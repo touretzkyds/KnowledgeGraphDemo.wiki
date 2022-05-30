@@ -1,5 +1,7 @@
 Reasonator displays WikiData entries in human-readable custom formats: https://reasonator.toolforge.org/?q=Q4504
-From the WikiData Query Service page, click on More Tools and select "Programmers".
+From the WikiData Query Service page, click on More Tools and select "For programmers".
+
+***
 
 Graph display: click on the "Table" in the nav bar above the search results, which brings up a pop-up menu. Scroll down to "Graph" at the very bottom. Sample graph display:
 ````
@@ -9,3 +11,8 @@ SELECT ?x ?r ?y WHERE {
   ?x ?r ?y  .
 }
 ````
+
+***
+Property browser: from the WikIData Query Service page, click on More Tools and selection "Visualization", then scroll down to Propbrowse.
+https://hay.toolforge.org/propbrowse/
+Type "P105" in the search box and then click on ID twice to sort by ascending id.
