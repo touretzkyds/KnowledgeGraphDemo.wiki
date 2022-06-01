@@ -16,3 +16,7 @@ SELECT ?x ?r ?y WHERE {
 Property browser: from the WikIData Query Service page, click on More Tools and selection "Visualization", then scroll down to Propbrowse.
 https://hay.toolforge.org/propbrowse/
 Type "P105" in the search box and then click on ID twice to sort by ascending id.
+
+***
+See the MediaWiki API (MWAPI) for a complex search capability:
+https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual/MWAPI
