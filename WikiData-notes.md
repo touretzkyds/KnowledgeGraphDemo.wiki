@@ -31,3 +31,5 @@ SELECT ?x ?r ?y  WHERE {
 ````
 
 ***
+Explanation of wd/wdt/p/ps/pq namespaces:
+https://stackoverflow.com/questions/36023098/querying-wikidata-difference-between-p-and-wdt-default-prefix
