@@ -20,3 +20,14 @@ Type "P105" in the search box and then click on ID twice to sort by ascending id
 ***
 See the MediaWiki API (MWAPI) for a complex search capability:
 https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual/MWAPI
+
+***
+How to get all the properties of a node except for foreign language terms:
+````
+SELECT ?x ?r ?y  WHERE {
+  BIND (wd:Q193327 as ?x).
+  ?x ?r ?y FILTER (lang(?y) in ("", "en") || !isLiteral(?y))
+  }
+````
+
+***
