@@ -1,7 +1,7 @@
 ### Properties needed ###
 * kgo:instanceOf (P31)
 * kgo:subclassOf (P279)
-* kgo:property (P1687)
+* kgo:associatedProperty (P1687)
 * kgo:facetOf (P1269)
 * kgo:taxonRank (P105)
 * kgo:hasQuality (P1552)
@@ -15,11 +15,17 @@
 * boltz:Q4120621 (rank)
 
 ### Triples needed ###
-Genus:
-* boltz:Q34740 (Genus) kgo:instanceOf boltz:Q427626 (taxonomic rank)
+Genus: boltz:Q34740
+* kgo:instanceOf boltz:Q427626 (taxonomic rank)
 
-Taxonomic rank:
-* boltz:Q427626 (taxonomic rank) kgo:instanceOf boltz:Q24017465 (third-order class)
-* boltz:Q427626 (taxonomic rank) kgo:facetOf boltz:Q8269924 (taxonomy)
-* boltz:Q427626 (taxonomic rank) kgo:property kgo:taxonRank
-* boltz:Q427626 (taxonomic rank) kgo:subclassOf boltz:Q4120621 (rank)
+Taxonomic rank: boltz:Q427626
+* kgo:instanceOf boltz:Q24017465 (third-order class)
+* kgo:facetOf boltz:Q8269924 (taxonomy)
+* kgo:associatedProperty kgo:taxonRank
+* kgo:subclassOf boltz:Q4120621 (rank)
+* schema:description "level in a taxonomic hierarchy"
+* rdfs:label "taxonomic rank"
+
+third-order class: boltz:Q24017465
+
+
