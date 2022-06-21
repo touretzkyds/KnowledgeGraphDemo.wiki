@@ -12,7 +12,7 @@
 * boltz:Q252730 type species
 * boltz:Q24017465 third-order class
 * boltz:Q8269924 taxonomy
-* boltz:Q4120621 (rank)
+* boltz:Q4120621 rank
 
 ### Triples needed ###
 Genus: boltz:Q34740
