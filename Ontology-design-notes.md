@@ -27,5 +27,7 @@ Taxonomic rank: boltz:Q427626
 * rdfs:label "taxonomic rank"
 
 third-order class: boltz:Q24017465
-
-
+* kgo:instanceOf boltz:Q24027474 (fourth-order class)
+* kgo:subclassOf boltz:Q23959932 (fixed-order class)
+* schema:description "metaclass whose instances are classes of classes of individual"
+* rdfs:label "third-order class"
