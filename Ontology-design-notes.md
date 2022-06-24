@@ -5,6 +5,10 @@
 * kgo:facetOf (P1269)
 * kgo:taxonRank (P105)
 * kgo:hasQuality (P1552)
+* kgo:wikidataProperty
+
+kgo:instanceOf
+* kgo:wikidataProperty "P31"
 
 ### Classes needed ###
 * boltz:Q34740 Genus
