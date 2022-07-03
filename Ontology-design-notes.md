@@ -7,8 +7,12 @@
 * kgo:hasQuality (P1552)
 * kgo:wikidataProperty
 
-kgo:instanceOf
-* kgo:wikidataProperty "P31"
+### Example property definition ###
+kgo:taxonRank
+* kgo:wikidataProperty "P105"
+* rdf:type rdf:Property
+* rdfs:label "taxon rank"
+* rdfs:range boltz:Q427626 (taxonomic rank)
 
 ### Classes needed ###
 * boltz:Q34740 Genus
